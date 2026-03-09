@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Arithmetic Operations</title>
+</head>
+
+<body>
+
+<h2>Arithmetic Operations using Switch Case</h2>
+
+<script>
+
+let num1 = parseFloat(prompt("Enter first number:"));
+let num2 = parseFloat(prompt("Enter second number:"));
+let choice = prompt("Enter operation (+, -, *, /):");
+
+let result;
+
+switch(choice)
+{
+    case "+":
+        result = num1 + num2;
+        document.write("Addition = " + result);
+        break;
+
+    case "-":
+        result = num1 - num2;
+        document.write("Subtraction = " + result);
+        break;
+
+    case "*":
+        result = num1 * num2;
+        document.write("Multiplication = " + result);
+        break;
+
+    case "/":
+        result = num1 / num2;
+        document.write("Division = " + result);
+        break;
+
+    default:
+        document.write("Invalid Operation");
+}
+
+</script>
+
+</body>
+</html>
+Enter first number: 10
+Enter second number: 5
+Enter operation (+, -, *, /): +
+
+Addition = 15
+Enter first number: 12
+Enter second number: 4
+Enter operation: /
+
+Division = 3
